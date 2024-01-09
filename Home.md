@@ -1,5 +1,6 @@
 # Welcome to the TPAPlusPlus wiki!
 TPAPlusPlus prides itself on being easy to setup, whilst still being extremely customizable. This wiki is being created to help you use TPAPlusPlus at it's maximum potential!
+* This wiki is currently in development!
 
 # Current Commands
 TPAPlusPlus currently features eight custom commands, here is a quick run-through over each of them (Command arguments marked with $ are optional!):
