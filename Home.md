@@ -1,7 +1,7 @@
 # Welcome to the TPAPlusPlus wiki!
 TPAPlusPlus prides itself on being easy to setup, whilst still being extremely customizable. This wiki is being created to help you use TPAPlusPlus at it's maximum potential!
 
-## Current Commands
+# Current Commands
 TPAPlusPlus currently features eight custom commands, here is a quick run-through over each of them (Command arguments marked with $ are optional!):
 * `/tpa [player]` • Sends a teleport request to any player.
 * `/tpahere [player]` • Sends a teleport here request to any player.
@@ -10,4 +10,4 @@ TPAPlusPlus currently features eight custom commands, here is a quick run-throug
 * `/tpacancel $[player]` • Cancels the last teleport request that you sent. If a player is specified, cancels the teleport request to that player.
 * `/tptoggle` • Toggles on/off teleport request's for the player running the command.
 * `/back` • After a player dies, running this command will teleport them to their latest death. This is optional and can be disabled in the config.
-* `/tpaplusplus` • This command has been moved to it's own section!
+* `/tpaplusplus` • [This command has been moved to it's own section!](https://github.com/SuperRicky14/TpaPlusPlus/wiki/TPAPlusPlus-Server-Management-Command)
