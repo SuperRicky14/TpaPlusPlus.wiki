@@ -14,4 +14,4 @@ This is an advanced and powerful command. It allows you to change the color-set 
 * `"&d"`: This will be the new secondary color, which is a nice light purple.
 * `"&a"`: This will be the new error color, which is a bright green.
 * **Note**: If you wish to set the main color OR the secondary color to be the same color as the error messages, you can do that. Although, the main color and secondary color CANNOT be the same, since there is no reasonable way to distinguish between the primary and secondary color when it is the same color code.
-* **Note**: If your messages become corrupt and/or broken in any way shape or form, simple delete **"tpaplusplus-messages.toml"** from the config folder then restart your game, which will reset all of your messages back to the defaults.
+* **Note**: If your messages become corrupt and/or broken in any way shape or form, simply delete **"tpaplusplus-messages.toml"** from the config folder then restart your game, which will reset all of your messages back to the defaults.
