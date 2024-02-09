@@ -11,4 +11,6 @@ TPAPlusPlus currently features eight custom commands, here is a quick run-throug
 * `/tpacancel $[player]` • Cancels the last teleport request that you sent. If a player is specified, cancels the teleport request to that player.
 * `/tptoggle` • Toggles on/off teleport request's for the player running the command.
 * `/back` • After a player dies, running this command will teleport them to their latest death. This is optional and can be disabled in the config.
+* `/tpblock` • Prevents a player from sending teleport requests to you.
+* `/tpunblock` • Allows a blocked player to send teleport requests to you again.
 * `/tpaplusplus` • [This command has been moved to it's own section!](https://github.com/SuperRicky14/TpaPlusPlus/wiki/TPAPlusPlus-Server-Management-Command)
