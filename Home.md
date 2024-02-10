@@ -1,5 +1,6 @@
 # Welcome to the TPAPlusPlus wiki!
 TPAPlusPlus prides itself on being easy to setup, whilst still being extremely customizable. This wiki is being created to help you use TPAPlusPlus at it's maximum potential!
+* TPAPlusPlus is the first TPA mod to exist on NeoForge, Forge, Fabric and Quilt. Furthermore, all player-data and config files will work on other platforms (NeoForge / Forge) Configs and Player Data will work on (Fabric / Quilt) Configs and Player Data)
 * This wiki is currently in development!
 
 # Current Commands
