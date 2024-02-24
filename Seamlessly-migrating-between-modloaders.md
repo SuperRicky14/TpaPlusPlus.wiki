@@ -1,5 +1,3 @@
-### How to migrate modloaders without losing your data / Configs
-
 This page of the wiki is dedicated to showing you how to switch between neoforge, forge, fabric or quilt without having to reconfigure the mod.
 
 # How to migrate your config
@@ -10,7 +8,7 @@ This page of the wiki is dedicated to showing you how to switch between neoforge
 4. Paste the config into your new servers config folder
 Your TPA++ messages should now be migrated to your new server without needing to change a thing!
 
-### How to migrate your player data ( blocked players, tptoggle, etc )
+# How to migrate your player data ( blocked players, tptoggle, etc )
 
 1. Copy the ".tpaplusplus" directory from your old server's "mods" folder.
 2. Paste the ".tpaplusplus" directory into your new servers "mods" folder.
