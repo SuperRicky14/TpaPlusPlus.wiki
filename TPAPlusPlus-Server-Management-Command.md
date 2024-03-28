@@ -5,7 +5,7 @@ This command needs a section of it's own, due to the amount of extra server-mana
 #### `/tpaplusplus refactor messages color-set "[colors]"`
 This is an advanced and powerful command. It allows you to change the color-set that every single message in the mod uses. This will let you make the look and feel of your mod completely different to any other servers in a matter of moments!
 * **How to use this feature, you may ask?** It's simple, let's say you wish to change the default gold and red color theme to blue and light purple, and change the default red error messages to a nice green. First, you will find the color you want on [this website](https://wiki.ess3.net/mc/), so for this example we have chosen `&3` for the blue color, `&d` for the light purple color, and `&a` for the green error messages color. 
-* All you need to do now, is run **`/tpaplusplus refactor messages color-set "&6,&c,&c,&3,&d,&a"`** then restart your game! This may look complicated, so let's break it down:
+* All you need to do now, is run **`/tpaplusplus refactor messages color-set &6 &c &c &3 &d &a`** then restart your game! This may look complicated, so let's break it down:
 * `"&6"`: This is the default gold color in the mod.
 * `"&c"`: This is the secondary red color that is used in the mod. Even though this color is the same as the error color, the mod is able to distinguish between it and the error color, because of the position this color code is in. The mod knows this is for the secondary color code, because it is the second color code.
 * `"&c"`: This is the color for error messages in the mod. Due to reasoning above, the mod also knows that this is the color for the error messages, because it is the third color code.
